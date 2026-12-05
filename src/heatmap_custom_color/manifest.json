@@ -1,0 +1,15 @@
+{
+    "name": "Heatmap Custom Color",
+    "package": "heatmap_custom_color",
+    "ankiweb_id": "",
+    "author": "vurado22 (fork); original by Glutanimate",
+    "version": "1.0.1+custom1",
+    "homepage": "https://github.com/vurado22/heatmap-custom-color",
+    "conflicts": [
+        "review_heatmap",
+        "1722241614",
+        "723520343"
+    ],
+    "mod": 1653397648,
+    "min_point_version": 28
+}
