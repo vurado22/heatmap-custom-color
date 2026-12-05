@@ -4,6 +4,12 @@ A fork of the Review Heatmap add-on for Anki that adds a user-configurable colou
 
 > Based on the Anki add-on [Review Heatmap](https://github.com/glutanimate/review-heatmap/) by Glutanimate. [Click here to support Glutanimate's work](https://glutanimate.com/support-my-work/).
 
+## Preview
+
+![Heatmap, options dialog and colour picker using a custom violet colour](screenshots/custom-color-overview.png)
+
+Left: the add-on options with the colour scheme set to Custom and the colour button showing the picked value. Centre: the yearly heatmap and the statistics numbers painted with that colour. Right: the colour picker with the resulting HTML value `#c480ff`.
+
 ## Changes in this fork
 
 - New module `custom_color.py`: turns one chosen colour into a 10-step scale and builds the CSS for both the heatmap cells and the statistics numbers.
